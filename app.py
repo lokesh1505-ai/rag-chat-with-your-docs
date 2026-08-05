@@ -2,9 +2,9 @@ import streamlit as st
 import tempfile
 import os
 
-from utils.pdf_processor import extract_text, chunk_text
-from utils.vector_store import VectorStore, load_embedding_model
-from utils.gemini_client import get_client, generate_answer_stream
+from pdf_processor import extract_text, chunk_text
+from vector_store import VectorStore, load_embedding_model
+from gemini_client import get_client, generate_answer_stream
 
 st.set_page_config(page_title="Chat With Your Documents", layout="wide")
 st.title("📚 Chat With Your Documents")
