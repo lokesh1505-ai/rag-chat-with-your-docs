@@ -1,55 +1,113 @@
-# Chat With Your Documents (RAG App)
+# 📄 RAG Chat With Your Docs
 
-Upload PDFs and ask questions about them in natural language. Uses
-Retrieval-Augmented Generation (RAG): your question is matched against
-relevant chunks of your documents using AI embeddings, and those chunks
-are given to Google's Gemini model to generate a grounded answer.
+An AI-powered document chat application that lets users upload PDF documents and ask questions using Retrieval-Augmented Generation (RAG). The application retrieves relevant document content and generates accurate answers using Google's Gemini AI.
 
-## Setup
+---
+
+## ✨ Features
+
+- 📄 Upload PDF documents
+- 🤖 Chat with your documents using Gemini AI
+- 🔍 Retrieval-Augmented Generation (RAG)
+- ⚡ Fast semantic document search
+- 💬 Streamlit web interface
+- 🔐 Secure API key handling
+
+---
+
+## 🛠️ Tech Stack
+
+- Python
+- Streamlit
+- Google Gemini AI
+- LangChain
+- FAISS Vector Store
+- PyPDF
+- Sentence Transformers
+
+---
+
+## 📁 Project Structure
+
+```
+rag-chat-with-your-docs/
+│
+├── app.py
+├── gemini_client.py
+├── pdf_processor.py
+├── vector_store.py
+├── requirements.txt
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/lokesh1505-ai/rag-chat-with-your-docs.git
+```
+
+Go into the project
+
+```bash
+cd rag-chat-with-your-docs
+```
+
+Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Get a free Gemini API key
+---
 
-1. Go to [aistudio.google.com](https://aistudio.google.com)
-2. Sign in with a Google account
-3. Click "Get API key" → "Create API key"
-4. Copy the key (you'll paste it into the app's sidebar, not into any file)
-
-## Run
+## ▶️ Run the Application
 
 ```bash
 streamlit run app.py
 ```
 
-1. Paste your Gemini API key into the sidebar
-2. Upload one or more PDFs
-3. Click "Process Documents"
-4. Ask questions in the chat box at the bottom
+Open your browser and visit
 
-## How it works
+```
+http://localhost:8501
+```
 
-- `utils/pdf_processor.py` — extracts text from PDFs and splits it into
-  overlapping chunks (so context isn't lost at chunk boundaries)
-- `utils/vector_store.py` — converts chunks into embeddings using
-  `sentence-transformers` and stores them in a FAISS index for fast
-  similarity search
-- `utils/gemini_client.py` — takes the most relevant chunks for a question
-  and asks Gemini to answer using only that context
-- `app.py` — Streamlit chat interface tying it all together
+---
 
-## Security note
+## 📸 Screenshots
 
-Your API key is entered at runtime in the sidebar and is never saved to
-a file or uploaded anywhere. If you push this project to GitHub, the key
-will NOT be included — just don't hardcode it into any `.py` file.
+Add screenshots of:
 
-## Ideas to extend this project
+- Home Page
+- PDF Upload
+- Chat Interface
+- AI Response
 
-- Support DOCX and TXT uploads, not just PDF
-- Show page numbers alongside sources
-- Add a "clear chat" button
-- Persist the vector index so you don't have to reprocess PDFs every session
-- Swap Gemini for a local model (via Ollama) for a fully offline version
+---
+
+## 🔮 Future Improvements
+
+- Support DOCX and TXT files
+- Multiple document upload
+- Chat history
+- Better semantic search
+- Export chat as PDF
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Lokesh**
+
+GitHub:
+https://github.com/lokesh1505-ai
