@@ -81,16 +81,16 @@ http://localhost:8501
 ## 📸 Screenshots
 
 ### Home
-![Home](Screenshots/home.png)
+![Home](Screenshots/home.png.png)
 
 ### Upload PDF
-![Upload](Screenshots/upload.png)
+![Upload](Screenshots/upload.png.png)
 
 ### Chat
-![Chat](Screenshots/chat.png)
+![Chat](Screenshots/chat.png.png)
 
 ### Response
-![Response](Screenshots/response.png)
+![Response](Screenshots/response.png.png)
 
 ---
 
