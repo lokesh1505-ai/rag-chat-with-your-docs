@@ -80,12 +80,17 @@ http://localhost:8501
 
 ## 📸 Screenshots
 
-Add screenshots of:
+### Home
+![Home](Screenshots/home.png)
 
-- Home Page
-- PDF Upload
-- Chat Interface
-- AI Response
+### Upload PDF
+![Upload](Screenshots/upload.png)
+
+### Chat
+![Chat](Screenshots/chat.png)
+
+### Response
+![Response](Screenshots/response.png)
 
 ---
 
