@@ -1,3 +1,8 @@
+## 🌐 Live Demo
+
+🔗 https://rag-chat-with-your-docs-hoidwb5xotv2xbtlthxxbc.streamlit.app/
+
+
 # 📄 RAG Chat With Your Docs
 
 An AI-powered document chat application that lets users upload PDF documents and ask questions using Retrieval-Augmented Generation (RAG). The application retrieves relevant document content and generates accurate answers using Google's Gemini AI.
